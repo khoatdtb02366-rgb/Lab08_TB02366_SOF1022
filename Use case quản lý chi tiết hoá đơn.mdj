@@ -735,7 +735,7 @@
 											"top": 406.5,
 											"width": 159,
 											"height": 13,
-											"text": "Cập nhập chi tiết hoá đơn"
+											"text": "Sửa chi tiết hoá đơn"
 										},
 										{
 											"_type": "LabelView",
@@ -771,7 +771,7 @@
 									"parentStyle": true,
 									"left": 467.5,
 									"top": 399.5,
-									"width": 170.189453125,
+									"width": 169,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGepmoApdPoO4I="
@@ -4648,7 +4648,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Cập nhập chi tiết hoá đơn"
+					"name": "Sửa chi tiết hoá đơn"
 				},
 				{
 					"_type": "UMLUseCase",
